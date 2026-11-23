@@ -5,6 +5,7 @@
   "automergeStrategy": "auto",
   "automergeType": "pr",
   "extends": [
+    "github>nexisltd/.github",
     "config:base"
   ]
 }
